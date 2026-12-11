@@ -1,0 +1,6 @@
+{
+  "name": "The Little Seed — Bilingual Short Video",
+  "description": "English learning short video for The Little Seed with synchronized English and Chinese subtitles, AI voice narration, interactive vocabulary, and downloadable video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
